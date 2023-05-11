@@ -1,6 +1,6 @@
 # pnp-video
 
-Code associated to the contribution BMVC 2023 submission "Lightweight and Multi-Task Plug-and-Play Video Restoration"
+Code associated to the BMVC 2023 submission "Lightweight and Multi-Task Plug-and-Play Video Restoration"
 
 ### Requirements
   - conda
