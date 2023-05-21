@@ -19,10 +19,10 @@ Full DAVIS 2017 test set downloadable at [https://data.vision.ee.ethz.ch/csergi/
 
 ## Video Results
 
-**Comparison videos** of the experiments described in the article are downloadable at [https://drive.google.com/drive/folders/1f-YOjAopNj2QPkOiXsRpY8QKcUqAuZft?usp=sharing](https://drive.google.com/drive/folders/1f-YOjAopNj2QPkOiXsRpY8QKcUqAuZft?usp=sharing) (to be replaced by a different solution and/or a Youtube link)
+**Comparison videos** of the experiments described in the article are downloadable at [https://drive.google.com/drive/folders/18XjdxNRGiBsM3DyvF-m82fgKEY3DkBFY?usp=sharing](https://drive.google.com/drive/folders/18XjdxNRGiBsM3DyvF-m82fgKEY3DkBFY?usp=sharing)
   - deblurring
-  - super-resolution
-  - demosaicking
+  - super-resolution (+ against learning-based methods)
   - interpolation of random missing pixels
+  - demosaicking
  
  Download the .mp4 files and look at the videos locally for minimal compression. Feel free to view the sequences at a lower framerate if needed.
